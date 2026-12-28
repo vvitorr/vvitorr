@@ -115,7 +115,7 @@ Ping statistics for vvitorr:
 
 <table align="center"><tr><td align="center" valign="top" width="130"><sub>01</sub><br/><a href="https://open.spotify.com/track/7malrqRM5g4fsjwJym4ore"><img src="https://i.scdn.co/image/ab67616d00001e02a8dd332042c0a8c40fc2deda" width="110" height="110" alt="Bar Da Praia"/></a><br/><b>Bar Da Praia</b><br/><sub>Isak</sub></td><td align="center" valign="top" width="130"><sub>02</sub><br/><a href="https://open.spotify.com/track/1Gur62EVdZOoYF49NRpB3H"><img src="https://i.scdn.co/image/ab67616d00001e029fd1f446a9dc36251d971139" width="110" height="110" alt="Sexto Sentido"/></a><br/><b>Sexto Sentido</b><br/><sub>Plutonio</sub></td><td align="center" valign="top" width="130"><sub>03</sub><br/><a href="https://open.spotify.com/track/0NWm7Vk62bOmr0PyfaZZnc"><img src="https://i.scdn.co/image/ab67616d00001e02a39235100cc945c6c3b4c265" width="110" height="110" alt="Trafuca"/></a><br/><b>Trafuca</b><br/><sub>Isak</sub></td><td align="center" valign="top" width="130"><sub>04</sub><br/><a href="https://open.spotify.com/track/6Cl6QW7pynWQHUPZro71mZ"><img src="https://i.scdn.co/image/ab67616d00001e02a8dd332042c0a8c40fc2deda" width="110" height="110" alt="Puta Da Mania"/></a><br/><b>Puta Da Mania</b><br/><sub>Isak</sub></td><td align="center" valign="top" width="130"><sub>05</sub><br/><a href="https://open.spotify.com/track/70VUEBLxpWiIfvYuzktTro"><img src="https://i.scdn.co/image/ab67616d00001e026707a18ae82e58da9ac2f194" width="110" height="110" alt="Pinga"/></a><br/><b>Pinga</b><br/><sub>Isak</sub></td></tr></table>
 
-<sub>updated 2026-12-21 UTC</sub>
+<sub>updated 2026-12-28 UTC</sub>
 
 </div>
 <!--SPOTIFY:END-->
